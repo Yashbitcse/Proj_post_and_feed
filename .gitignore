@@ -1,0 +1,11 @@
+node_modules/
+mybackend/node_modules/
+myfrontend/node_modules/
+.env
+mybackend/.env
+myfrontend/.env
+myfrontend/dist/
+dist/
+*.log
+.DS_Store
+Thumbs.db
